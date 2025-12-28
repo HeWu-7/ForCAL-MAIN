@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+weights/
+demo/output/
+*.log
+.idea/
+venv/
